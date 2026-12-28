@@ -42,19 +42,19 @@ const SECURITY = [
   {
     kicker: '01 / PENTESTING',
     title: 'Web, infraestrutura e mobile',
-    text: 'Testes ofensivos generalistas com escopo definido e autorização. O objetivo é demonstrar impacto real, não colecionar alerta de scanner: caminho de exploração, evidência reproduzível e correção sugerida.',
+    text: 'Testes de segurança em aplicações web, APIs, redes internas e aplicativos mobile, realizados com autorização e escopo previamente definidos. Os achados são documentados com evidências, impacto e recomendações de correção.',
     items: ['Aplicações web e APIs', 'Rede interna e serviços', 'Aplicativos mobile'],
   },
   {
     kicker: '02 / BUG BOUNTY',
     title: 'Crow, nos programas brasileiros',
-    text: 'Ativo como Crow no BUGPAY e no BugHunt, trabalhando apenas dentro do escopo escrito de cada programa e com contas próprias. Regra simples: sem escopo claro, sem teste.',
+    text: 'Participação em programas de bug bounty nas plataformas BUGPAY e BugHunt, sob o nome Crow. Os testes são restritos aos ativos e regras publicados por cada programa, utilizando contas próprias.',
     items: ['BUGPAY · BugHunt', 'Escopo escrito, sempre', 'Contas próprias de teste'],
   },
   {
     kicker: '03 / HARDWARE',
     title: 'RF, NFC e firmware embarcado',
-    text: 'Cardputer ADV com Cap CC1101 e NFC no bolso, Raspberry Pi 4 com Kali na bancada. Firmware próprio, leitura de sinais e automação para estudo e laboratório.',
+    text: 'Desenvolvimento e testes com ESP32-S3, M5Stack Cardputer ADV, módulo CC1101, NFC e Raspberry Pi 4 com Kali Linux, incluindo firmware, interfaces web embarcadas e análise de sinais.',
     items: ['ESP32-S3 · CC1101 · NFC', 'Raspberry Pi 4 · Kali', 'Firmware e WebUI próprios'],
   },
 ]
@@ -63,7 +63,7 @@ const PROJECTS = [
   {
     kicker: 'FIRMWARE / ESP32-S3',
     title: 'REAPER',
-    text: 'Firmware para o M5Stack Cardputer ADV com Cap CC1101 e NFC: 23 módulos de RF, rede, BLE e NFC, WebUI completa, instalador pelo navegador e pipeline de build que publica cada versão automaticamente.',
+    text: 'Firmware para o M5Stack Cardputer ADV com Cap CC1101 e NFC. A versão atual reúne 23 módulos de RF, rede, BLE e NFC, interface web integrada, instalador pelo navegador e processo automatizado de compilação e publicação.',
     meta: 'v9.0 · M5Burner em revisão',
     href: LINKS.reaperSite,
     linkLabel: 'Site e instalador',
@@ -72,7 +72,7 @@ const PROJECTS = [
   {
     kicker: 'OPEN SOURCE / BRUCE',
     title: 'Contribuições ao Bruce',
-    text: 'Ferramentas de rede escritas e testadas no hardware para o firmware Bruce: banner grabbing, descoberta mDNS, Wake-on-LAN e Net Tools, submetidas como pull requests ao projeto.',
+    text: 'Contribuições ao firmware Bruce com ferramentas de rede testadas no Cardputer ADV: banner grabbing, descoberta de serviços mDNS, Wake-on-LAN e utilitários de diagnóstico de rede.',
     meta: 'PRs #3255–#3258 em revisão',
     href: 'https://github.com/BruceDevices/firmware/pulls?q=is%3Apr+author%3AWessYu',
     linkLabel: 'Ver pull requests',
@@ -81,7 +81,7 @@ const PROJECTS = [
   {
     kicker: 'REFERÊNCIA / SEGURANÇA',
     title: 'Catálogo de ferramentas',
-    text: 'Catálogo público e pesquisável com 210 ferramentas de segurança organizadas por área, cada uma com finalidade, uso e exemplos. Feito para consulta rápida durante estudo e trabalho de campo.',
+    text: 'Catálogo público com 210 ferramentas de segurança organizadas em dez áreas. Cada registro apresenta finalidade, contexto de uso e exemplos de aplicação.',
     meta: '210 ferramentas · 10 áreas',
     href: LINKS.catalogo,
     linkLabel: 'Abrir catálogo',
@@ -90,7 +90,7 @@ const PROJECTS = [
   {
     kicker: 'DEV TOOLING / QUALIDADE',
     title: 'Component Vault',
-    text: 'Governança de componentes baseada em análise AST de TypeScript: políticas do repositório, baseline para código legado, correções automáticas guardadas e enforcement em pull request.',
+    text: 'Ferramenta de governança de componentes baseada em análise AST de código TypeScript e TSX, com políticas configuráveis, baseline para bases existentes, correções automáticas e verificação em pull requests.',
     meta: 'TypeScript · AST · CI',
     href: 'https://component-vault-dun.vercel.app',
     linkLabel: 'Ver produto',
@@ -99,7 +99,7 @@ const PROJECTS = [
   {
     kicker: 'DEV TOOLING / PERFORMANCE',
     title: 'Velocity',
-    text: 'Diagnóstico de performance com evidência: análise estática, medição de build, métricas reais em Chromium, benchmarks de Node e gates de regressão em CI com relatórios JSON e SARIF.',
+    text: 'Ferramenta de análise de performance que combina análise estática, medição de artefatos de build, métricas coletadas em Chromium, benchmarks de Node.js e verificações de regressão em integração contínua.',
     meta: 'Chromium · Benchmark · CI',
     href: 'https://github.com/WessYu/velocity',
     linkLabel: 'Ver código',
@@ -108,7 +108,7 @@ const PROJECTS = [
   {
     kicker: 'APPSEC / DEFENSIVO',
     title: 'SPECTER e NEXUS',
-    text: 'SPECTER procura regressões de segurança em código, dependências e aplicação publicada. NEXUS orquestra qualidade, performance e segurança em um único gate antes do merge.',
+    text: 'SPECTER identifica regressões de segurança em código-fonte, dependências e aplicações publicadas. NEXUS integra verificações de qualidade, performance e segurança em um único processo de validação.',
     meta: 'AppSec · SARIF · Engineering gate',
     href: 'https://github.com/WessYu/SPECTER',
     linkLabel: 'Ver código',
@@ -145,11 +145,11 @@ export default function App() {
           <p className="eyebrow">Pentester · Developer · Hardware hacker</p>
           <h1 id="hero-title">Wesley Cruz</h1>
           <p className="tagline">
-            Segurança ofensiva em web, infraestrutura e mobile — e as ferramentas para provar cada achado.
+            Segurança ofensiva, desenvolvimento de software e sistemas embarcados.
           </p>
           <p className="lede">
-            Trabalho dos dois lados do sistema: testo aplicações e redes com autorização e escopo claro, e construo
-            o software ao redor disso, de firmware embarcado a ferramentas de engenharia publicadas em npm.
+            Atuação em testes de segurança de aplicações web, infraestrutura e dispositivos móveis, além do
+            desenvolvimento de firmware, ferramentas de engenharia e aplicações full-stack.
           </p>
           <div className="heroActions">
             <a className="button buttonPrimary" href="#reaper">Conhecer o REAPER</a>
@@ -186,10 +186,10 @@ export default function App() {
       <section className="section" id="seguranca" aria-labelledby="seguranca-title">
         <div className="sectionHead">
           <p className="eyebrow">Segurança</p>
-          <h2 id="seguranca-title">Ofensivo com método, dentro do escopo.</h2>
+          <h2 id="seguranca-title">Áreas de atuação</h2>
           <p>
-            Nada de teste no escuro. Cada trabalho começa com autorização e limites escritos, e termina com
-            evidência que outra pessoa consegue reproduzir.
+            Os trabalhos de segurança são conduzidos com autorização, escopo documentado e registro técnico
+            dos procedimentos e resultados.
           </p>
         </div>
         <div className="cardGrid">
@@ -211,9 +211,10 @@ export default function App() {
           <p className="eyebrow">Projeto em destaque</p>
           <h2 id="reaper-title">REAPER para Cardputer ADV</h2>
           <p>
-            Firmware próprio para o M5Stack Cardputer ADV com Cap CC1101 e NFC. Menu único com todas as
-            ferramentas soltas, WebUI completa pela rede do próprio aparelho, galeria, emulador Game Boy e
-            instalador direto pelo navegador. Cada versão nova compila e publica sozinha pelo pipeline do repositório.
+            Firmware desenvolvido para o M5Stack Cardputer ADV com Cap CC1101 e NFC. Inclui menu com 23
+            módulos, interface web acessível pela rede criada pelo dispositivo, galeria de imagens, emulador
+            Game Boy e Game Boy Color e instalador pelo navegador. Novas versões são compiladas e publicadas
+            por um pipeline automatizado.
           </p>
           <div className="heroActions">
             <a className="button buttonPrimary" href={LINKS.reaperSite} target="_blank" rel="noreferrer">
@@ -229,8 +230,8 @@ export default function App() {
       <section className="section" id="projetos" aria-labelledby="projetos-title">
         <div className="sectionHead">
           <p className="eyebrow">Projetos</p>
-          <h2 id="projetos-title">Trabalho publicado, não promessa.</h2>
-          <p>Firmware, contribuições open source e ferramentas de engenharia com código aberto e prova reproduzível.</p>
+          <h2 id="projetos-title">Projetos selecionados</h2>
+          <p>Projetos de firmware, contribuições para software de código aberto e ferramentas de desenvolvimento.</p>
         </div>
         <div className="cardGrid">
           {PROJECTS.map((project) => (
@@ -253,7 +254,7 @@ export default function App() {
       <section className="section" id="stack" aria-labelledby="stack-title">
         <div className="sectionHead">
           <p className="eyebrow">Stack</p>
-          <h2 id="stack-title">Ferramentas de trabalho, sem enfeite.</h2>
+          <h2 id="stack-title">Tecnologias e ferramentas</h2>
         </div>
         <div className="stackGrid">
           {STACK.map(([group, items]) => (
@@ -266,20 +267,20 @@ export default function App() {
           ))}
         </div>
         <ol className="method">
-          <li><span>01</span><div><strong>Escopo e autorização</strong><p>Limites escritos antes de qualquer teste.</p></div></li>
-          <li><span>02</span><div><strong>Exploração com evidência</strong><p>Caminho reproduzível, não só o alerta da ferramenta.</p></div></li>
-          <li><span>03</span><div><strong>Relatório e correção</strong><p>Impacto, prova e o que mudar para fechar a falha.</p></div></li>
-          <li><span>04</span><div><strong>Código que sustenta</strong><p>Automação e gates para a regressão não voltar.</p></div></li>
+          <li><span>01</span><div><strong>Definição de escopo</strong><p>Autorização e limites do trabalho documentados antes do início dos testes.</p></div></li>
+          <li><span>02</span><div><strong>Execução dos testes</strong><p>Validação manual dos achados e coleta de evidências técnicas.</p></div></li>
+          <li><span>03</span><div><strong>Relatório técnico</strong><p>Descrição das vulnerabilidades, impacto, evidências e recomendações de correção.</p></div></li>
+          <li><span>04</span><div><strong>Automação</strong><p>Verificações automatizadas para identificar regressões em versões posteriores.</p></div></li>
         </ol>
       </section>
 
       <footer className="footer" id="contato">
         <div>
           <p className="eyebrow">Contato</p>
-          <h2>Vamos testar o que importa.</h2>
+          <h2>Contato profissional</h2>
           <p>
-            Caxias do Sul, RS · trabalho remoto. Aberto a oportunidades em segurança ofensiva e desenvolvimento,
-            e a projetos com escopo sério.
+            Caxias do Sul, Rio Grande do Sul, Brasil. Disponível para oportunidades remotas em segurança
+            ofensiva e desenvolvimento de software.
           </p>
         </div>
         <div className="footerLinks">
