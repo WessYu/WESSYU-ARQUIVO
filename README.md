@@ -1,49 +1,38 @@
 # WESSYU — ARQUIVO
 
 <p align="center">
-  <img src="./assets/readme-preview.svg" alt="Preview do WESSYU Arquivo" width="100%" />
+  <img src="./public/reaper-floppy.svg" alt="REAPER" width="560" />
 </p>
 
-<p align="center"><strong>Portfólio editorial de software, produto e engenharia.</strong></p>
+<p align="center"><strong>Portfólio de Wesley Cruz — pentester, developer e hardware hacker.</strong></p>
 
-<p align="center"><a href="https://wessyu-arquivo.vercel.app/">Abrir portfólio</a> · <a href="https://github.com/WessYu">GitHub</a> · <a href="https://www.linkedin.com/in/wesley-cruz2001/">LinkedIn</a></p>
+<p align="center">
+  <a href="https://wessyu-arquivo.vercel.app/">Abrir portfólio</a> ·
+  <a href="https://github.com/WessYu">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/wesley-santos-cruz-b57589213">LinkedIn</a>
+</p>
 
 ## Sobre
 
-O **WESSYU Arquivo** apresenta meu trabalho como Software Developer com base forte em front-end. A seleção atual combina produtos web e developer tooling para mostrar interface, arquitetura de produto, performance, segurança e automação de entrega.
+Segurança ofensiva em web, infraestrutura e mobile, com autorização e escopo claro, e o software ao redor
+disso: firmware embarcado, contribuições open source e ferramentas de engenharia.
 
-O site não funciona como um currículo transformado em página. Os projetos são apresentados com contexto técnico, decisões, implementação, evidências visuais e links para código ou produto.
+## Destaques
 
-## Engineering toolkit
-
-- **NEXUS** — orquestra qualidade, performance e segurança em um único engineering gate;
-- **Component Vault** — governança de componentes e análise AST com CLI e CI;
-- **Velocity** — diagnóstico de performance, benchmark e controle de regressão;
-- **SPECTER** — application security defensivo antes e depois do deploy.
-
-## Produtos selecionados
-
-- **DevMatch** — produto full stack de recrutamento técnico com perfis por papel, vagas reais, compatibilidade, matches e chat;
-- **Differenza** — redesign com auditoria visual, reorganização de conteúdo e implementação responsiva.
+- **REAPER** — firmware para o M5Stack Cardputer ADV com Cap CC1101 e NFC: 23 módulos de RF, rede, BLE e
+  NFC, WebUI completa, instalador pelo navegador e pipeline de publicação automática.
+  [Site](https://wessyu.github.io/REAPER-Cardputer/) · [Código](https://github.com/WessYu/REAPER-Cardputer)
+- **Bug bounty como Crow** — ativo no BUGPAY e no BugHunt, apenas dentro do escopo escrito de cada programa.
+- **Bruce** — ferramentas de rede submetidas ao firmware Bruce (PRs #3255–#3258, em revisão).
+- **Catálogo de ferramentas** — 210 ferramentas de segurança organizadas por área, com busca e exemplos.
+  [Abrir](https://wessyu.github.io/reaper-catalogo/)
+- **Developer tooling** — Component Vault, Velocity, SPECTER e NEXUS: qualidade, performance e segurança
+  de aplicação com evidência reproduzível e gates de CI.
 
 ## Stack
 
-React · TypeScript · JavaScript · Next.js · Node.js · PostgreSQL · Prisma · Fastify · Playwright · Vite · GitHub Actions
-
-## Arquitetura do portfólio
-
-A interface principal é React/Vite. O conteúdo final do hero, toolkit e projetos vive de forma declarativa nos componentes React; o JavaScript de enhancement fica restrito à experiência do project reel, como navegação, cursor contextual e controles de scroll.
-
-```text
-src/
-├── App.tsx                    # conteúdo, toolkit e estudos de caso
-├── components/                # componentes reutilizáveis
-├── projectReel.ts             # interação do reel
-├── types.ts                   # contratos dos estudos de caso
-└── *.css                      # layout, reel e responsividade
-public/
-└── projects/                  # screenshots e assets dos projetos
-```
+TypeScript · React · Next.js · Node.js · Fastify · PostgreSQL · Prisma · Playwright · GitHub Actions ·
+ESP32-S3 · PlatformIO · Kali Linux
 
 ## Executando localmente
 
@@ -51,11 +40,11 @@ public/
 git clone https://github.com/WessYu/WESSYU-ARQUIVO.git
 cd WESSYU-ARQUIVO
 npm install
-npm run build
 npm run dev
 ```
 
 ## Autor
 
-**Wesley Cruz** — Software Developer  
-[Portfólio](https://wessyu-arquivo.vercel.app/) · [GitHub](https://github.com/WessYu) · [LinkedIn](https://www.linkedin.com/in/wesley-cruz2001/) · [E-mail](mailto:wess.c@proton.me)
+**Wesley Cruz** — Caxias do Sul, RS, Brasil
+[Portfólio](https://wessyu-arquivo.vercel.app/) · [GitHub](https://github.com/WessYu) ·
+[LinkedIn](https://www.linkedin.com/in/wesley-santos-cruz-b57589213) · [E-mail](mailto:wess.c@proton.me)
